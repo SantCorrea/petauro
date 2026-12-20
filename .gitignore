@@ -1,0 +1,33 @@
+# Caché local de Godot; conservar project.godot, escenas, scripts y recursos.
+game/.godot/
+
+# Variables locales y secretos.
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+**/secrets/
+**/credentials.json
+**/service-account*.json
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Salidas de compilación y exportación.
+build/
+dist/
+exports/
+game/build/
+game/dist/
+game/exports/
+
+# Archivos temporales de editores y del sistema.
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
